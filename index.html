@@ -1,0 +1,197 @@
+<!DOCTYPE html> 
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Dream Cheesecakes</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fff4ec, #f2d3bd);
+}
+
+/* Card */
+.card {
+  background: linear-gradient(to bottom, #fff3e6, #f6dfc8);
+  padding: 32px 28px; /* reduced vertical padding */
+  border-radius: 38px;
+  text-align: center;
+  width: min(350px, 92vw);
+  box-shadow: 0 25px 70px rgba(140, 80, 40, 0.25);
+  animation: fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Logo */
+.logo-wrap {
+  display: inline-block;
+  padding: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FFD98A, #E0B65A, #C9962F);
+  box-shadow: 0 10px 25px rgba(201, 150, 47, 0.7);
+  margin-bottom: 14px; /* reduced */
+  animation: float 4s ease-in-out infinite;
+}
+
+.logo {
+  width: 150px;
+  border-radius: 50%;
+  display: block;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Title */
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  margin: 6px 0 6px; /* slightly reduced */
+  color: #6B3F2A;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-shadow: 1px 2px 4px rgba(0,0,0,0.22);
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 90px;
+  height: 3px;
+  margin: 6px auto 0; /* reduced */
+  border-radius: 10px;
+  background: linear-gradient(to right, #FFD98A, #C9962F);
+}
+
+/* Tagline */
+.tagline {
+  font-size: 14.8px;
+  font-weight: 500;
+  font-style: italic;
+  color: #8a5a43;
+  line-height: 1.6;
+  margin: 14px 0 22px; /* reduced height */
+}
+
+.emoji {
+  font-style: normal;
+  display: inline-block;
+  font-size: 1.05em;
+}
+
+/* Buttons */
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  border-radius: 55px;
+  margin: 10px 0; /* reduced spacing between buttons */
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 40%;
+  width: 100%;
+  background: rgba(255,255,255,0.15);
+  border-radius: 0 0 80px 80px;
+}
+
+.button:active {
+  transform: scale(0.97);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.whatsapp {
+  background: linear-gradient(to bottom, #2AFF6A, #25D366, #128C44);
+}
+
+.instagram {
+  background: linear-gradient(45deg,
+    #FFD76A,
+    #FF7A18,
+    #F00073,
+    #C600A0,
+    #7F2AFF,
+    #405DE6
+  );
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <div class="logo-wrap">
+    <img src="https://uploads.onecompiler.io/44b2mnkkg/44b2mm9j9/Layer%201%20Frame.png" class="logo" alt="Logo">
+  </div>
+
+  <h1>Dream Cheesecakes</h1>
+
+  <div class="tagline">
+    We don’t just bake cheesecakes, we bake memories.
+    <span class="emoji">😋</span>
+  </div>
+
+  <a href="https://wa.me/qr/XKMTBFQ6FHCEF1" class="button whatsapp">
+    <img class="icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" style="filter: invert(1);">
+    Order on WhatsApp
+  </a>
+
+  <a href="https://www.instagram.com/dream_cheesecakes_2025?igsh=MTl4YXk2OG9hczBvNw==" class="button instagram">
+    <img class="icon" src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" style="filter: invert(1);">
+    Follow on Instagram
+  </a>
+
+</div>
+
+<script src="https://twemoji.maxcdn.com/v/latest/twemoji.min.js" crossorigin="anonymous"></script>
+<script>
+  twemoji.parse(document.body, { folder: 'svg', ext: '.svg' });
+</script>
+
+</body>
+</html>
